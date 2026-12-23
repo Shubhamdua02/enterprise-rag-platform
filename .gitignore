@@ -29,3 +29,16 @@ artifacts/
 # Logs
 *.log
 
+# Project virtual environment
+AWS_env/
+
+# Terraform and OpenTofu
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+
