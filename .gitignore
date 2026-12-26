@@ -7,6 +7,8 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
+AWS_env
+toyota_env
 
 # Local configuration and secrets
 .env
@@ -28,9 +30,6 @@ artifacts/
 
 # Logs
 *.log
-
-# Project virtual environment
-AWS_env/
 
 # Terraform and OpenTofu
 .terraform/

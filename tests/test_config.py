@@ -16,7 +16,7 @@ def test_custom_region(monkeypatch):
     assert get_aws_region() == "us-west-2"
 
 
-def test_fault_inference_mode(monkeypatch):
+def test_default_inference_mode(monkeypatch):
     monkeypatch.delenv("INFERENCE_MODE", raising=False)
     assert get_inference_mode() == "local"
 
